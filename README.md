@@ -1,2 +1,12 @@
-# figma-to-wp-landing
-Responsive, accessible landing page template with CSS design tokens, a starting point for custom WordPress themes. Live demo on GitHub Pages.
+# Figma to WordPress Landing Page Template
+
+Responsive, accessible landing page template using CSS design tokens, meant as the static starting point for a custom WordPress theme.
+
+**Live demo:** https://itsdarshanpatel.github.io/figma-to-wp-landing/
+
+Single-file project, no build step and no dependencies. Open `index.html` in a browser.
+
+Built by [Darshan Patel](https://itsdarshanpatel.com), WordPress and CMS developer in Surat, India.
+Portfolio: https://itsdarshanpatel.com | Contact: https://itsdarshanpatel.com/contact/
+
+License: MIT

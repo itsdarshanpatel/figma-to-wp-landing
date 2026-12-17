@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Figma to WordPress Landing Page Template | Darshan Patel</title>
+<meta name="description" content="Responsive, accessible landing page template with CSS variables, built as a pixel-perfect Figma to WordPress starting point.">
+<style>
+:root{--c1:#5b3df5;--c2:#00c2a8;--ink:#12132a;--mut:#5d6180;--bg:#fff;--soft:#f3f1ff;--r:18px;--max:1100px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);line-height:1.6}
+a{color:inherit}.w{max-width:var(--max);margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(255,255,255,.9);backdrop-filter:blur(8px);border-bottom:1px solid #eceaf8;z-index:5}
+nav{display:flex;justify-content:space-between;align-items:center;height:64px}nav b{font-size:1.15rem}nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}nav a{text-decoration:none;color:var(--mut)}
+.btn{display:inline-block;padding:12px 20px;border-radius:12px;background:var(--c1);color:#fff;text-decoration:none;font-weight:600}.btn.o{background:transparent;color:var(--c1);border:2px solid var(--c1)}
+.hero{padding:80px 0 60px;background:radial-gradient(900px 400px at 80% -10%,var(--soft),transparent)}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:0 0 16px}.hero p{color:var(--mut);font-size:1.15rem}
+.mock{aspect-ratio:4/3;border-radius:var(--r);background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 30px 60px -20px rgba(91,61,245,.5);display:grid;place-items:center;color:#fff;font-weight:700;font-size:1.3rem}
+section{padding:64px 0}h2{font-size:clamp(1.6rem,3.5vw,2.2rem);margin:0 0 10px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:26px}
+.card{background:var(--soft);border-radius:var(--r);padding:24px}.card h3{margin:0 0 6px}.card p{margin:0;color:var(--mut)}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:26px}.steps div{border:1px solid #e6e3f7;border-radius:var(--r);padding:22px}.steps div:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--c1);color:#fff;font-weight:700;margin-bottom:10px}
+.cta{background:var(--ink);color:#fff;text-align:center;border-radius:var(--r);padding:48px 20px}.cta p{color:#c9cbe6}
+footer{padding:28px 0;color:var(--mut);text-align:center;font-size:.9rem}
+@media(max-width:760px){.hero .w{grid-template-columns:1fr}nav ul{display:none}}
+:focus-visible{outline:3px solid var(--c2);outline-offset:3px}
+</style></head><body>
+<header><div class="w"><nav aria-label="Main"><b>Studio<span style="color:var(--c1)">Kit</span></b><ul><li><a href="#features">Features</a></li><li><a href="#process">Process</a></li><li><a href="#contact">Contact</a></li></ul><a class="btn" href="#contact">Get started</a></nav></div></header>
+<main>
+<div class="hero"><div class="w"><div><h1>From Figma file to fast WordPress theme</h1><p>A clean, responsive landing page template with design tokens, semantic HTML and no frameworks. Use it as the starting point for a custom WordPress theme.</p><p><a class="btn" href="#contact">Start a project</a> <a class="btn o" href="#features">See features</a></p></div><div class="mock" role="img" aria-label="Product preview placeholder">Your product preview</div></div></div>
+<section id="features"><div class="w"><h2>Built the way a theme should be</h2><p style="color:var(--mut)">Every value comes from a CSS variable, so matching a Figma style guide takes minutes.</p>
+<div class="cards"><div class="card"><h3>Design tokens</h3><p>Colors, radius and widths live in :root and map 1:1 to Figma styles.</p></div><div class="card"><h3>Responsive grid</h3><p>CSS grid with auto-fit, no media query clutter, tested from 320px up.</p></div><div class="card"><h3>Accessible</h3><p>Landmarks, focus states, contrast and keyboard navigation included.</p></div><div class="card"><h3>Fast by default</h3><p>No JavaScript, no external fonts, one small HTML file.</p></div></div></div></section>
+<section id="process" style="background:var(--soft)"><div class="w"><h2>How a design becomes a theme</h2><div class="steps"><div><b>Audit the Figma file</b><p>Extract tokens, spacing scale and components.</p></div><div><b>Build static HTML and CSS</b><p>Pixel-check against the design at each breakpoint.</p></div><div><b>Convert to a WordPress theme</b><p>Template parts, custom post types, ACF-style fields or a custom plugin.</p></div><div><b>Optimize and launch</b><p>Caching, image formats and a 90+ PageSpeed target.</p></div></div></div></section>
+<section id="contact"><div class="w"><div class="cta"><h2>Need this built in WordPress?</h2><p>I am Darshan Patel, a WordPress and CMS developer in Surat, India.</p><a class="btn" href="https://itsdarshanpatel.com/contact/">Contact me</a></div></div></section>
+</main><footer>Template by <a href="https://itsdarshanpatel.com">Darshan Patel</a>. MIT licensed.</footer></body></html>
